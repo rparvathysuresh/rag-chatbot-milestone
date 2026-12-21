@@ -3,8 +3,8 @@
     "scheme_name": "HDFC Large Cap Fund",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "slug": "hdfc-large-cap-fund",
-    "last_scraped": "2026-12-20T10:40:28.760Z",
-    "content_hash": "sha256:6e12ae41e421be303d531b4df375131456a14722775c06694ad640690413b95e",
+    "last_scraped": "2026-12-21T12:47:31.554Z",
+    "content_hash": "sha256:856d1a8121dcb3ed889dac8c248fb062315aefc3505a5ff2ef938424631e905c",
     "raw_size_bytes": 481504,
     "clean_size_bytes": 14034,
     "clean_line_count": 140
@@ -13,8 +13,8 @@
     "scheme_name": "HDFC Mid-Cap Fund",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "slug": "hdfc-mid-cap-fund",
-    "last_scraped": "2026-12-20T10:40:31.178Z",
-    "content_hash": "sha256:94c1f6d79e9ecb60e4097522f3ec3c1361bdb3ed70b35eb0b2e43d8cea76199f",
+    "last_scraped": "2026-12-21T12:47:34.099Z",
+    "content_hash": "sha256:24ce3d4f8e52e2d19c58b8e55b81440fd02ad15f0099d6d89411d1a17d996f55",
     "raw_size_bytes": 513405,
     "clean_size_bytes": 17275,
     "clean_line_count": 168
@@ -23,8 +23,8 @@
     "scheme_name": "HDFC Small Cap Fund",
     "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
     "slug": "hdfc-small-cap-fund",
-    "last_scraped": "2026-12-20T10:40:33.561Z",
-    "content_hash": "sha256:f0ab954323c5318ea8a11302d453c4ee35ccd6f500e16382fcbec45b04e05e5d",
+    "last_scraped": "2026-12-21T12:47:36.423Z",
+    "content_hash": "sha256:fdaebe1525d114d41f80736b0d0a00ba0842ad6dbc5341e4e8234481dc8b262a",
     "raw_size_bytes": 530909,
     "clean_size_bytes": 18953,
     "clean_line_count": 184
@@ -33,8 +33,8 @@
     "scheme_name": "HDFC Gold ETF FoF",
     "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
     "slug": "hdfc-gold-etf-fof",
-    "last_scraped": "2026-12-20T10:40:35.970Z",
-    "content_hash": "sha256:28be0f59cb04171a3db3f767ae51db412e1918aa755b1562cce20cbb963b6f16",
+    "last_scraped": "2026-12-21T12:47:39.104Z",
+    "content_hash": "sha256:cbea2bdb1d115018743b56763b89e3aebf755105848dd73423da702527c96983",
     "raw_size_bytes": 400629,
     "clean_size_bytes": 9702,
     "clean_line_count": 53
@@ -43,9 +43,9 @@
     "scheme_name": "HDFC Silver ETF FoF",
     "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
     "slug": "hdfc-silver-etf-fof",
-    "last_scraped": "2026-12-20T10:40:38.303Z",
-    "content_hash": "sha256:7db825b47e31d15142cafa65d3250b116f4636ae1df3cee27ddf1b5830777e13",
-    "raw_size_bytes": 373068,
+    "last_scraped": "2026-12-21T12:47:41.506Z",
+    "content_hash": "sha256:a2a359f6845e173719ff1b2274477d5b21ed21c393aaa366a2563891ed6cbbf0",
+    "raw_size_bytes": 373069,
     "clean_size_bytes": 10563,
     "clean_line_count": 66
   }
