@@ -3,50 +3,50 @@
     "scheme_name": "HDFC Large Cap Fund",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "slug": "hdfc-large-cap-fund",
-    "last_scraped": "2026-12-21T12:47:31.554Z",
-    "content_hash": "sha256:856d1a8121dcb3ed889dac8c248fb062315aefc3505a5ff2ef938424631e905c",
-    "raw_size_bytes": 481504,
-    "clean_size_bytes": 14034,
-    "clean_line_count": 140
+    "last_scraped": "2026-12-22T12:29:50.342Z",
+    "content_hash": "sha256:5c81dcea287be835d9d00cb14cca45d0eb118c1e470e6a0b9f8b7297f9393efd",
+    "raw_size_bytes": 477276,
+    "clean_size_bytes": 14312,
+    "clean_line_count": 129
   },
   {
     "scheme_name": "HDFC Mid-Cap Fund",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "slug": "hdfc-mid-cap-fund",
-    "last_scraped": "2026-12-21T12:47:34.099Z",
-    "content_hash": "sha256:24ce3d4f8e52e2d19c58b8e55b81440fd02ad15f0099d6d89411d1a17d996f55",
-    "raw_size_bytes": 513405,
-    "clean_size_bytes": 17275,
-    "clean_line_count": 168
+    "last_scraped": "2026-12-22T12:29:52.858Z",
+    "content_hash": "sha256:fd6e8b97c0fd1cbf098ba85882f6f8c1a457e389c24d90767f9e36109c347e55",
+    "raw_size_bytes": 509295,
+    "clean_size_bytes": 17542,
+    "clean_line_count": 157
   },
   {
     "scheme_name": "HDFC Small Cap Fund",
     "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
     "slug": "hdfc-small-cap-fund",
-    "last_scraped": "2026-12-21T12:47:36.423Z",
-    "content_hash": "sha256:fdaebe1525d114d41f80736b0d0a00ba0842ad6dbc5341e4e8234481dc8b262a",
-    "raw_size_bytes": 530909,
-    "clean_size_bytes": 18953,
-    "clean_line_count": 184
+    "last_scraped": "2026-12-22T12:29:55.270Z",
+    "content_hash": "sha256:f7f73a9689fe85dd772b28ae990df726cdd0d7fd4c68d71753214a64aa605ac7",
+    "raw_size_bytes": 526670,
+    "clean_size_bytes": 19230,
+    "clean_line_count": 173
   },
   {
     "scheme_name": "HDFC Gold ETF FoF",
     "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
     "slug": "hdfc-gold-etf-fof",
-    "last_scraped": "2026-12-21T12:47:39.104Z",
-    "content_hash": "sha256:cbea2bdb1d115018743b56763b89e3aebf755105848dd73423da702527c96983",
-    "raw_size_bytes": 400629,
-    "clean_size_bytes": 9702,
-    "clean_line_count": 53
+    "last_scraped": "2026-12-22T12:29:57.666Z",
+    "content_hash": "sha256:c1983874d323b96e88abb8a9cce26cc65698b71dfb1f9a04d322ce73f05f1bd8",
+    "raw_size_bytes": 395120,
+    "clean_size_bytes": 9487,
+    "clean_line_count": 44
   },
   {
     "scheme_name": "HDFC Silver ETF FoF",
     "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
     "slug": "hdfc-silver-etf-fof",
-    "last_scraped": "2026-12-21T12:47:41.506Z",
-    "content_hash": "sha256:a2a359f6845e173719ff1b2274477d5b21ed21c393aaa366a2563891ed6cbbf0",
-    "raw_size_bytes": 373069,
-    "clean_size_bytes": 10563,
-    "clean_line_count": 66
+    "last_scraped": "2026-12-22T12:30:00.095Z",
+    "content_hash": "sha256:d57750509534193f9bc682eb8476d3d53d538622359166d2b1d79cb45d297c48",
+    "raw_size_bytes": 367676,
+    "clean_size_bytes": 10342,
+    "clean_line_count": 57
   }
 ]
